@@ -6,7 +6,7 @@ inputs:
   version:
     description: 'ew-cli version to use'
     required: true
-    default: '1.6.1'
+    default: '1.6.2'
   # Authentication
   api-token:
     description: 'Api token for emulator.wtf'
@@ -171,7 +171,7 @@ runs:
   using: composite
   steps:
     - name: Run instrumented tests
-      uses: emulator-wtf/actions/run-tests@0d2c74736a40b078ff88fabb2bf76f0ab8c5d18c # v1.2.6
+      uses: emulator-wtf/actions/run-tests@761b2b1f718a16473e01b0bcf0e7a7bc96d73905 # v1.2.7
       with:
         # ew-cli
         version: ${{ inputs.version }}
