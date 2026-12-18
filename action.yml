@@ -171,7 +171,7 @@ runs:
   using: composite
   steps:
     - name: Run instrumented tests
-      uses: emulator-wtf/actions/run-tests@761b2b1f718a16473e01b0bcf0e7a7bc96d73905 # v1.2.7
+      uses: emulator-wtf/actions/run-tests@4d70e10afc72efbf6d7c68ed1d0a7480a0069f21 # v1.3.0
       with:
         # ew-cli
         version: ${{ inputs.version }}
